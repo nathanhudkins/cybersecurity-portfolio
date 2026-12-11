@@ -1,7 +1,4 @@
-# cybersecurity-portfolio
-Public hands-on cybersecurity portfolio.
-
-# Welcome to my cybersecurity portfolio.
+# Welcome to my cybersecurity portfolio
 
 Documented cloud security investigations, built in a live Azure tenant
 (Mad Hat Labs, a multi-user training environment).
